@@ -1,0 +1,22 @@
+EERD ==> ERD + شوية مفاهيم متقدمة زي الوراثة والتخصص
+زى مثلا 
+
+1. Generalization / Specialization
+يعني تقسيم حاجة كبيرة لحاجات صغيرة 
+
+2. Inheritance (الوراثة)
+الحاجات صغيرة بتاخد صفات من الحاجة الكبيرة
+
+3. Aggregation
+تعامل علاقة كأنها كيان
+
+4. Disjoint vs Overlapping
+Disjoint: الكيان ينتمي لنوع واحد بس
+Overlapping: ينفع ينتمي لأكتر من نوع
+
+5. Total vs Partial Participation
+Total: لازم الكيان يكون ليه نوع
+Partial: عادي يبقى بدون نوع
+
+
+
